@@ -1,0 +1,22 @@
+{
+  "name": "naridon-monorepo",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "npm run dev --workspace=demo-app",
+    "dev:ui": "npm run dev --workspace=ui-components",
+    "dev:demo": "npm run dev --workspace=demo-app",
+    "build": "npm run build --workspaces",
+    "build:ui": "npm run build --workspace=ui-components",
+    "build:demo": "npm run build --workspace=demo-app"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.3"
+  },
+  "dependencies": {
+    "react-router-dom": "^7.11.0"
+  }
+}
